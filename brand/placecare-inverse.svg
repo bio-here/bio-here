@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="placecare">
+  <title>placecare</title>
+  <path fill="#9AE8B8" fill-rule="evenodd" d="M6 60V33C6 14.5 17.5 4 36 4H58V15C58 33.3 46.4 44 28 44H17V60ZM17 34H28C40.5 34 47 26.5 47 14H36C23.6 14 17 21.6 17 34Z"/>
+  <circle cx="32" cy="24" r="5.2" fill="#C0F7B4"/>
+</svg>
